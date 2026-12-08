@@ -1,3 +1,5 @@
+<p align="center"><strong>English</strong> · <a href="README.tr.md">Türkçe</a></p>
+
 <div align="center">
   <img src="assets/icon.webp" width="104" alt="Televis app icon" />
   <h1>Televis for Samsung Smart TVs</h1>
