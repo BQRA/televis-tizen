@@ -2,6 +2,10 @@
 
 Televis is a closed-source IPTV player for Samsung Tizen TVs. Play live TV, movies and series using your own authorized Xtream Codes account. Televis is a player, not an IPTV service, and does not provide playlists or channels.
 
+## Premium
+
+Televis includes a 15-day free trial, after which a paid Premium plan is required to continue using the app. Premium covers the player only; it does not include IPTV subscriptions, playlists or content.
+
 ## Installation
 
 Download the `.wgt` package from [Releases](https://github.com/BQRA/televis-tizen/releases) and install it with [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung). You can add this repository under Settings > Installing > Your sources in Apps2Samsung once a release is available.
